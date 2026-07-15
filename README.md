@@ -1,6 +1,8 @@
 # Task Handoff Summary Skill
 
-一个用于 Codex 的中文交接摘要 Skill。当当前任务上下文接近上限、需要把工作转交到新任务，或需要清晰记录当前进展时，它会生成一份可直接粘贴到新任务的结构化摘要。
+[English](README.en.md) | 简体中文
+
+一个用于 Codex 的交接摘要 Skill。当当前任务上下文接近上限、需要把工作转交到新任务，或需要清晰记录当前进展时，它会生成一份可直接粘贴到新任务的结构化摘要。
 
 ## 解决的问题
 
@@ -20,7 +22,7 @@
 将仓库中的 Skill 目录复制到 Codex 的本地 Skill 目录：
 
 ```bash
-git clone <你的仓库地址>
+git clone https://github.com/booboom/task-handoff-summary-skill.git
 cp -R task-handoff-summary-skill/task-handoff-summary ~/.codex/skills/
 ```
 

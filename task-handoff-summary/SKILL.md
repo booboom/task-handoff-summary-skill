@@ -17,7 +17,7 @@ description: Generate a concise, evidence-based handoff summary for continuing t
 
 ## 输出格式
 
-严格使用以下中文 Markdown 模板。没有内容的栏目写“无”或删除该条，不要填充空话。
+严格使用以下 Markdown 模板。没有内容的栏目写“无”或删除该条，不要填充空话。
 
 ```markdown
 # 新任务交接摘要

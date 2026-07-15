@@ -1,0 +1,4 @@
+interface:
+  display_name: "任务交接摘要"
+  short_description: "在上下文接近上限时生成可直接粘贴的新任务交接摘要。"
+  default_prompt: "使用 $task-handoff-summary 为当前任务生成可直接用于新任务的交接摘要。"
